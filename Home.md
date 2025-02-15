@@ -1,4 +1,3 @@
-# Home
 
 Welcome to the api-key-steward wiki!
 
